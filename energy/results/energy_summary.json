@@ -1,0 +1,25 @@
+{
+  "ettin68m": {
+    "energy_vs_compute_slope": 0.9880626665017949,
+    "energy_vs_compute_intercept": 0.013847936215863372,
+    "pearson_energy_compute": 0.999803921477684,
+    "pearson_energy_latency": 0.9999322960476893,
+    "full_fp32_j_per_query": 45.361154285714285,
+    "gainer50_fp32": {
+      "compute_ratio": 0.5,
+      "energy_ratio": 0.5114074950473672,
+      "dyn_energy_ratio": 0.5070506202548558,
+      "latency_ratio": 0.5162842534923449,
+      "ndcg_retained": 0.9364818804275755
+    },
+    "gainer50_fp16": {
+      "compute_ratio": 0.5,
+      "energy_ratio": 0.20371237718566496,
+      "dyn_energy_ratio": 0.19990762591498576,
+      "latency_ratio": 0.20774057132197477,
+      "ndcg_retained": 0.9405394823401462
+    },
+    "full_fp16_energy_ratio": 0.38422579823491515,
+    "idle_power_w_median": 29.9974187189433
+  }
+}

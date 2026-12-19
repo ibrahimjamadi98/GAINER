@@ -1,17 +1,22 @@
 {
   "upload_type": "software",
   "title": "GAINER: Gain-Aware Allocation of Transformer Depth for Efficient Cross-Encoder Re-Ranking (code and results)",
-  "description": "<p>Code and registered runs of the paper <em>GAINER: Gain-Aware Allocation of Transformer Depth for Efficient Cross-Encoder Re-Ranking</em> (I. Mohd Jamadi and S. Anuar, preprint, 2026; submitted to the International Journal of Advanced Computer Science and Applications).</p><p>The two Google Colab notebooks run the leave-one-dataset-out evaluation on seven BEIR datasets with two cross-encoder backbones and five seeds: the main registered run (hypotheses H1–H3, pre-registration SHA-256 e77241073ba22c17b36151adcffacaf3e7f47ff36b3fd38cbebae413026b4746) and the second registered family on value-of-computation allocation (H4–H6, SHA-256 1f4050281d4dbf8a27543aa6672f7295ea86880db50d1aecea2818ec52ef11b1). Both are saved with the outputs of their registered runs. No dataset is redistributed.</p>",
+  "description": "<p>Code and registered runs of the paper <em>GAINER: Gain-Aware Allocation of Transformer Depth for Efficient Cross-Encoder Re-Ranking</em> (I. Mohd Jamadi, S. Anuar and M. H. H. Roslan, International Journal of Advanced Computer Science and Applications, vol. 17, no. 11, pp. 710–720, 2026).</p><p>The two Google Colab notebooks run the leave-one-dataset-out evaluation on seven BEIR datasets with two cross-encoder backbones and five seeds: the main registered run (hypotheses H1–H3, pre-registration SHA-256 e77241073ba22c17b36151adcffacaf3e7f47ff36b3fd38cbebae413026b4746) and the second registered family on value-of-computation allocation (H4–H6, SHA-256 1f4050281d4dbf8a27543aa6672f7295ea86880db50d1aecea2818ec52ef11b1). Both are saved with the outputs of their registered runs.</p><p>Version 1.1.0 adds a GPU energy study (<code>energy/</code>): a notebook that runs the same implementation unchanged and measures per-query GPU energy of GAINER and its baselines with NVML's energy counter on an NVIDIA T4, in FP32 and FP16, together with the raw measurement windows, tables, figures and run manifest. No dataset is redistributed.</p>",
   "creators": [
     {
       "name": "Mohd Jamadi, Ibrahim",
-      "affiliation": "Faculty of Artificial Intelligence, Universiti Teknologi Malaysia",
+      "affiliation": "UNITAR International University; Universiti Teknologi Malaysia",
       "orcid": "0009-0007-7571-3354"
     },
     {
       "name": "Anuar, Syahid",
       "affiliation": "Faculty of Artificial Intelligence, Universiti Teknologi Malaysia",
       "orcid": "0000-0001-7869-0257"
+    },
+    {
+      "name": "Roslan, Muhammad Hamirul Hamizan",
+      "affiliation": "UNITAR International University; Universiti Malaya",
+      "orcid": "0009-0006-1035-6053"
     }
   ],
   "license": "MIT",
@@ -23,9 +28,18 @@
     "early exit",
     "adaptive computation",
     "efficient inference",
-    "pre-registration"
+    "pre-registration",
+    "energy efficiency",
+    "GPU energy measurement",
+    "green information retrieval"
   ],
   "related_identifiers": [
+    {
+      "identifier": "https://thesai.org/Downloads/Volume17No11/Paper_59-GAINER_Gain_Aware_Allocation_of_Transformer_Depth.pdf",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-article",
+      "scheme": "url"
+    },
     {
       "identifier": "10.5281/zenodo.23340638",
       "relation": "isSupplementTo",
@@ -33,5 +47,5 @@
       "scheme": "doi"
     }
   ],
-  "version": "1.0.0"
+  "version": "1.1.0"
 }

@@ -6,3 +6,4 @@ PyStemmer==3.1.0
 pytrec_eval-terrier==0.5.10
 pyarrow
 jinja2
+nvidia-ml-py            # energy study only (NVML energy counter)

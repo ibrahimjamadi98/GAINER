@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this code or its results, please cite the associated paper."
 title: "GAINER: Gain-Aware Allocation of Transformer Depth for Efficient Cross-Encoder Re-Ranking"
 type: software
-version: "1.0.0"
-date-released: "2026-10-13"
+version: "1.1.0"
+date-released: "2026-12-19"
 doi: "10.5281/zenodo.23341180"
 repository-code: "https://github.com/ibrahimjamadi98/GAINER"
 license: MIT
@@ -18,6 +18,10 @@ authors:
     affiliation: "Faculty of Artificial Intelligence, Universiti Teknologi Malaysia (UTM), Kuala Lumpur, Malaysia"
     email: "syahid.anuar@utm.my"
     orcid: "https://orcid.org/0000-0001-7869-0257"
+  - family-names: "Roslan"
+    given-names: "Muhammad Hamirul Hamizan"
+    affiliation: "Faculty of Artificial Intelligence and Frontier Technologies, UNITAR International University; Faculty of Computer Science and Information Technology, Universiti Malaya, Kuala Lumpur, Malaysia"
+    orcid: "https://orcid.org/0009-0006-1035-6053"
 keywords:
   - information retrieval
   - neural re-ranking
@@ -25,14 +29,22 @@ keywords:
   - early exit
   - adaptive computation
   - efficient inference
+  - energy efficiency
+  - GPU energy measurement
 preferred-citation:
-  type: unpublished
+  type: article
   title: "GAINER: Gain-Aware Allocation of Transformer Depth for Efficient Cross-Encoder Re-Ranking"
   authors:
     - family-names: "Jamadi"
       given-names: "Ibrahim Mohd"
     - family-names: "Anuar"
       given-names: "Syahid"
+    - family-names: "Roslan"
+      given-names: "Muhammad Hamirul Hamizan"
+  journal: "International Journal of Advanced Computer Science and Applications"
+  volume: 17
+  issue: 11
+  start: 710
+  end: 720
   year: 2026
-  notes: "Preprint. Submitted to the International Journal of Advanced Computer Science and Applications"
-  doi: "10.5281/zenodo.23340638"
+  url: "https://thesai.org/Downloads/Volume17No11/Paper_59-GAINER_Gain_Aware_Allocation_of_Transformer_Depth.pdf"
